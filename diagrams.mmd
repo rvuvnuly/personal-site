@@ -1,0 +1,34 @@
+%% Sequence diagram - language switching
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser (page)
+  participant J as lang.js
+  participant T as translations
+  participant L as localStorage
+  V->>B: click RU
+  B->>J: setLanguage('ru')
+  J->>T: get texts for 'ru'
+  T-->>J: texts
+  J->>B: update text, title, meta, html lang
+  J->>L: save 'ru'
+  V->>B: open another page
+  B->>J: init()
+  J->>L: read language
+  L-->>J: 'ru'
+  J->>B: render page in Russian
+
+%% Component diagram
+flowchart LR
+  V[Visitor browser] --> H[HTML pages]
+  H --> C[CSS styles]
+  H --> J[lang.js / main.js]
+  J --> T[translations kk ru en]
+  J --> L[(localStorage)]
+  H --> A[assets / icons]
+  subgraph Host[InfinityFree htdocs over HTTPS]
+    H
+    C
+    J
+    T
+    A
+  end

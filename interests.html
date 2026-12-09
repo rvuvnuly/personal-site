@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Қызығушылықтар — Бақдәулет</title>
+<meta name="description" content="Менің қызығушылықтарым: футбол, кітап оқу және би.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="interests">
+<a class="skip" href="#main" data-i18n="ui.skip">Негізгі мазмұнға өту</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html" data-page-link="index.html" data-i18n="name">Бақдәулет</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="ui.menu">Мәзір</button>
+    <div class="langs" role="group" data-i18n-label="ui.langs" aria-label="Тілді таңдау">
+      <button class="lang-btn" type="button" data-lang="kk" lang="kk" aria-pressed="true">KK</button>
+      <button class="lang-btn" type="button" data-lang="ru" lang="ru" aria-pressed="false">RU</button>
+      <button class="lang-btn" type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+    </div>
+    <nav class="site-nav" id="site-nav" data-i18n-label="ui.nav" aria-label="Негізгі мәзір">
+      <ul><li><a href="index.html" data-page-link="index.html" data-i18n="nav.home">Басты бет</a></li><li><a href="about.html" data-page-link="about.html" data-i18n="nav.about">Білімім</a></li><li><a href="interests.html" data-page-link="interests.html" data-i18n="nav.interests" aria-current="page">Қызығушылықтар</a></li><li><a href="plans.html" data-page-link="plans.html" data-i18n="nav.plans">Жоспарлар</a></li><li><a href="contact.html" data-page-link="contact.html" data-i18n="nav.contact">Байланыс</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<h1 data-i18n="int.h1">Қызығушылықтар</h1>
+<p class="lead" data-i18n="int.intro">Оқудан тыс уақытта мені мыналар қызықтырады.</p>
+<ul class="items">
+  <li><div class="row"><svg width="28" height="28" viewBox="0 0 24 24" role="img" data-i18n-label="icon.football" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><polygon points="12,7.5 16,10.4 14.5,15 9.5,15 8,10.4" fill="currentColor"/><path d="M12 7.5V2.2M16 10.4l5.4-1.6M14.5 15l3.3 4.4M9.5 15l-3.3 4.4M8 10.4L2.6 8.8"/></svg><div><strong data-i18n="int.i1">Футбол</strong><span data-i18n="int.i1d">Мені футбол қызықтырады.</span></div></div></li>
+  <li><strong data-i18n="int.i2">Кітап оқу</strong><span data-i18n="int.i2d">Мен кітап оқуды ұнатамын.</span></li>
+  <li><strong data-i18n="int.i3">Би</strong><span data-i18n="int.i3d">Мен билеуді ұнатамын.</span></li>
+</ul>
+</main>
+<footer class="site-footer"><p data-i18n="footer.privacy">Құпиялылық: сайтта жеке деректер жарияланбайды.</p></footer>
+<script src="js/translations.js"></script>
+<script src="js/lang.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
